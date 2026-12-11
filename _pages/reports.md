@@ -7,6 +7,8 @@ author_profile: true
 
 {% include base_path %}
 
+R. Vincent Pohl and Monica Farid. [“Evaluation of Section 1115 Demonstrations That Change Over Time.”](https://www.medicaid.gov/medicaid/section-1115-demo/downloads/evaluation-reports/demos-change-time.pdf) White paper submitted to the Centers for Medicare & Medicaid Services. Washington, DC: Mathematica, July 2026.
+
 R. Vincent Pohl, Alli Steiner, Monica Lazaro Davadi, Kara Nester, Leah Faunce, Monica Farid, and Becca Gordon. [“Analysis of the Colorado Option, pursuant to § 10-16-1310, C.R.S.”](https://www.mathematica.org/download-media?MediaItemId={9E94F7BD-B8BB-4B08-960E-4A3BC2C78F58}) Final evaluation report submitted to the Colorado Division of Insurance. Washington, DC: Mathematica, January 2026.
 
 Keith Kranker, Boyd Gilman, Matthew Niedzwiecki, R. Vincent Pohl, Arnold Chen, Jonathan Gellar, Marlena Luhr, Patricia Rowan, Lauren Vollmer Forrow, and Danielle Whicher. [“Evaluation of the Medicare Care Choices Model.”](https://www.cms.gov/priorities/innovation/data-and-reports/2023/mccm-fifth-annrpt) Fifth and Final Report submitted to the Center for Medicare & Medicaid Innovation. Princeton, NJ: Mathematica, November 2023. <br />
